@@ -1,0 +1,39 @@
+{
+  "name": "ai-code-agent",
+  "displayName": "AI Code Agent",
+  "description": "Generate docs & analyze code with AI (starter scaffold)",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onCommand:aiCodeAgent.generateDocs"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "aiCodeAgent.generateDocs",
+        "title": "AI Code Agent: Generate Docs"
+      },
+      {
+        "command": "aiCodeAgent.analyzeCode",
+        "title": "AI Code Agent: Analyze Code"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "axios": "^1.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.80.0",
+    "vscode": "^1.1.37"
+  }
+}
